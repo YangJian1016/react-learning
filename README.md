@@ -1,25 +1,57 @@
-# React 前端学习目录
+# React 全盘学习计划
 
-从 WPF 转向 React 的渐进式练习仓库（约 6 周）。
+这是从 WPF 迁移到 React 的完整路线图。前 6 课打基础，后续课程从工程化、性能、测试、部署到你关心的 Photon 方向，逐步做深。
 
-## 你的起点
+## 阶段一：基础与核心心智（已完成到第 6 课）
 
-- **HTML / CSS**：已有基础 → 第 0 课约 30 分钟快速对照
-- **JavaScript**：正式从第 1 课起步（学 React 的关键）
-- **背景**：全程保留 WPF 概念对照
-
-## 课程列表
-
-| 课次 | 目录 | 内容 | 状态 |
+| 课次 | 目录 | 核心主题 | 状态 |
 |---|---|---|---|
-| 第 0 课（可选） | `lesson-00-html-css-review/` | HTML/CSS 与 WPF/XAML 快速对照 | 已完成 |
-| 第 1 课 | `lesson-01-js-basics/` | JS 基础：变量、函数、数组、事件、fetch | 已完成 |
-| 第 2 课 | `lesson-02-react-vite/` | Vite + React 第一个组件 | 已完成 |
-| 第 3 课 | `lesson-03-props-state/` | Props、State、事件 | 已完成 |
-| 第 4 课 | `lesson-04-hooks-todo/` | Hooks + Todo App | 已完成 |
-| 第 5 课 | `lesson-05-router-api/` | Router + API | 已完成 |
-| 第 6 课 | `lesson-06-context-share/` | Context + 共享状态 | 进行中 |
+| 第 0 课（可选） | lesson-00-html-css-review/ | HTML/CSS 与 WPF/XAML 对照 | 已完成 |
+| 第 1 课 | lesson-01-js-basics/ | JS 基础与事件、异步入门 | 已完成 |
+| 第 2 课 | lesson-02-react-vite/ | React 组件与 Vite 启动链路 | 已完成 |
+| 第 3 课 | lesson-03-props-state/ | Props、State、事件响应 | 已完成 |
+| 第 4 课 | lesson-04-hooks-todo/ | Hooks 协作与本地持久化 | 已完成 |
+| 第 5 课 | lesson-05-router-api/ | 路由、服务层、前后端联调 | 已完成 |
+| 第 6 课 | lesson-06-context-share/ | Context 与共享状态 | 进行中 |
 
-## 建议
+## 阶段二：第 6 课之后完整计划（重点）
 
-在 Cursor 中 **Open Folder** 打开本目录 `react-learning`，方便后续继续学习。
+| 课次 | 主题 | 你会学到什么 | 产出物 | 建议时长 |
+|---|---|---|---|---|
+| 第 7 课 | useReducer + 状态建模 | 复杂状态拆分、action 设计、状态机思维 | reducer 版任务管理模块 | 2-3 天 |
+| 第 8 课 | 自定义 Hook | 抽离复用逻辑、API Hook、UI Hook 分层 | useTodos、useFetch、useDebounce | 2-3 天 |
+| 第 9 课 | 表单与校验 | 受控表单、校验策略、错误提示设计 | 多字段表单页面（含校验） | 2 天 |
+| 第 10 课 | 服务端状态管理 | 缓存、重试、失效、并发请求策略 | React Query 或 SWR 实战页 | 2-3 天 |
+| 第 11 课 | 认证与权限 | 登录态、路由守卫、角色权限 | 登录 + 受保护路由 Demo | 2-3 天 |
+| 第 12 课 | TypeScript in React | 组件类型、Props 泛型、API 类型定义 | TS 版本的核心模块 | 3-4 天 |
+| 第 13 课 | 测试体系 | 单元测试、组件测试、关键流程回归 | Vitest + Testing Library 用例 | 3 天 |
+| 第 14 课 | 性能优化 | memo、代码分割、渲染边界、虚拟列表 | 性能优化前后对比报告 | 2-3 天 |
+| 第 15 课 | 工程化与质量 | ESLint、Prettier、提交规范、CI | 自动检查流水线 | 2 天 |
+| 第 16 课 | 部署与运维 | 打包策略、环境变量、发布与回滚 | 可上线构建与部署脚本 | 2 天 |
+| 第 17 课 | Photon 方向专项 | React 与 Photon 设计语言/组件风格融合 | Photon 风格页面与组件集 | 3-4 天 |
+| 第 18 课 | 毕业项目 | 从需求到上线的完整闭环 | 1 个可展示项目（含文档） | 1-2 周 |
+
+## 每课统一验收标准
+
+1. 功能可运行：本地 dev 可打开且核心功能可操作。
+2. 构建通过：npm run build 无报错。
+3. 代码可读：关键逻辑有教学注释，目录分层清晰。
+4. 有总结：每课 README 写明目标、关键点、常见坑。
+5. 有提交记录：每课至少 1 个清晰 commit。
+
+## 建议学习节奏
+
+1. 每周 2-3 课，留 1 次复盘。
+2. 每课分三段：概念 20%，动手 60%，复盘 20%。
+3. 每完成 3 课做一次小项目整合，不只做零散练习。
+
+## 当前到下一步
+
+1. 当前：第 6 课进行中（Context + 共享状态）。
+2. 下一步：进入第 7 课（useReducer + 状态建模），把 Context 与 reducer 组合成更稳的状态层。
+
+## 里程碑目标
+
+1. 里程碑 A（第 10 课后）：可独立做中小型 React 前端功能页。
+2. 里程碑 B（第 14 课后）：可完成性能与质量优化。
+3. 里程碑 C（第 18 课后）：可交付可部署、可展示、可维护项目。
