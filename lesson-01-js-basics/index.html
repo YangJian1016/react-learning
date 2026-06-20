@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>第 1 课：JavaScript 基础</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <!-- 第 1 部分：变量、函数、事件 -->
+      <section>
+        <h1>JavaScript 问候练习</h1>
+        <p class="hint">输入名字，点击按钮，看看 JavaScript 如何更新页面。</p>
+
+        <label for="name-input">你的名字</label>
+        <input id="name-input" type="text" placeholder="例如：小明" />
+
+        <div class="actions">
+          <button id="greet-btn" type="button">打招呼</button>
+          <button id="clear-btn" type="button" class="secondary">清空</button>
+        </div>
+
+        <p id="message" class="message">等待输入…</p>
+      </section>
+
+      <hr class="divider" />
+
+      <!-- 第 2 部分：数组 map / filter -->
+      <section>
+        <h2>团队成员（数组）</h2>
+        <p class="hint">用 <code>filter</code> + <code>map</code> 渲染列表 —— 类似 LINQ 的 Where + Select。</p>
+
+        <label for="filter-input">按名字筛选</label>
+        <input id="filter-input" type="text" placeholder="输入关键字，如：张" />
+
+        <ul id="member-list" class="list"></ul>
+      </section>
+
+      <hr class="divider" />
+
+      <!-- 第 3 部分：fetch 异步请求 -->
+      <section>
+        <h2>从 API 加载（fetch）</h2>
+        <p class="hint">点击按钮，从远程接口拉取用户 —— 类似 WPF 的 <code>HttpClient</code>。</p>
+
+        <div class="actions">
+          <button id="fetch-btn" type="button">加载远程用户</button>
+        </div>
+
+        <p id="fetch-status" class="status">尚未请求</p>
+        <ul id="api-user-list" class="list"></ul>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

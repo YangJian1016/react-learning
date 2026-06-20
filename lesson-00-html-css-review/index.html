@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>第 0 课：HTML/CSS 与 WPF 对照</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--
+      WPF 类比：Window + 居中 Content
+      body 用 flex 把 main 卡片居中 —— 类似 HorizontalAlignment/VerticalAlignment = Center
+    -->
+    <main class="card">
+      <!-- WPF 类比：Grid Row 0 — 标题区 -->
+      <header class="card-header">
+        <h1>用户资料</h1>
+        <p class="subtitle">HTML/CSS 布局对照示例</p>
+      </header>
+
+      <!-- WPF 类比：Grid Row 1 — StackPanel 纵向表单 -->
+      <section class="form">
+        <div class="field">
+          <label for="name">姓名</label>
+          <input id="name" type="text" placeholder="张三" />
+        </div>
+
+        <div class="field">
+          <label for="role">角色</label>
+          <select id="role">
+            <option value="dev">开发</option>
+            <option value="qa">测试</option>
+            <option value="pm">产品</option>
+          </select>
+        </div>
+
+        <div class="field field-inline">
+          <label>
+            <input type="checkbox" checked />
+            接收通知
+          </label>
+        </div>
+      </section>
+
+      <!-- WPF 类比：StackPanel Orientation=Horizontal — 底部按钮栏 -->
+      <footer class="actions">
+        <button type="button" class="btn primary">保存</button>
+        <button type="button" class="btn secondary">取消</button>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "lesson-05-router-api",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "api": "json-server --watch db.json --port 3000",
+    "dev:all": "concurrently -k -n API,WEB -c cyan,green \"npm:api\" \"npm:dev\"",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.18.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.2",
+    "concurrently": "^9.2.0",
+    "json-server": "^1.0.0-beta.3",
+    "vite": "^6.3.5"
+  }
+}
