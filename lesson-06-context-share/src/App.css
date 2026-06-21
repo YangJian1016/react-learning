@@ -82,6 +82,21 @@
   flex-wrap: wrap;
 }
 
+.name-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.65rem;
+}
+
+.name-row input {
+  margin: 0;
+  width: 100%;
+  padding: 0.62rem 0.74rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+
 .card {
   padding: 1.15rem;
   border-radius: 18px;

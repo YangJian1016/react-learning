@@ -48,14 +48,21 @@ function DemoShell() {
 function App() {
   const [count, setCount] = useState(0);
   const [theme, setTheme] = useState('light');
+  const [username, setUsername] = useState('游客');
 
   const value = {
     count,
     theme,
+    username,
     increment: () => setCount((prev) => prev + 1),
     decrement: () => setCount((prev) => prev - 1),
     reset: () => setCount(0),
     toggleTheme: () => setTheme((prev) => (prev === 'light' ? 'dark' : 'light')),
+    // 统一在源头做兜底，避免被设置为空字符串。
+    updateUsername: (newName) => {
+      const next = String(newName || '').trim();
+      setUsername(next || '游客');
+    },
   };
 
   return (
